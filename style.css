@@ -1,0 +1,44 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.full-page {
+  min-height: 100vh;
+}
+
+.sidebar {
+  border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+/* Make sidebar look good in dark too */
+[data-bs-theme="dark"] .sidebar {
+  border-right: 1px solid rgba(255,255,255,0.12);
+}
+
+/* Active category highlight */
+.nav-link.active {
+  background: #1db954;
+  color: #fff !important;
+  border-radius: 8px;
+}
+
+/* Animal image styling */
+.animal-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Theme dropdown checkmark: show only for active button */
+.dropdown-item .checkmark {
+  visibility: hidden;
+}
+
+.dropdown-item.active .checkmark,
+.dropdown-item[aria-pressed="true"] .checkmark {
+  visibility: visible;
+}

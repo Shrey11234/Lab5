@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animals</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container-fluid full-page">
+    <div class="row h-100">
+
+      <!-- Sidebar -->
+      <aside class="col-md-3 sidebar d-flex flex-column p-3">
+        <h2 class="mb-3">Animal Categories</h2>
+
+        <ul class="nav flex-column mb-4">
+          <li class="nav-item"><a class="nav-link active category-link" href="#" data-category="all">All</a></li>
+          <li class="nav-item"><a class="nav-link category-link" href="#" data-category="mammals">Mammals</a></li>
+          <li class="nav-item"><a class="nav-link category-link" href="#" data-category="birds">Birds</a></li>
+          <li class="nav-item"><a class="nav-link category-link" href="#" data-category="wild">Wild</a></li>
+        </ul>
+
+        <!-- Theme switcher (same idea as Bootstrap docs / your ZIP js expects data-bs-theme-value) -->
+        <div class="mt-auto">
+          <div class="dropdown">
+            <button
+              class="btn btn-outline-secondary dropdown-toggle w-100"
+              id="bd-theme"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              <span id="bd-theme-text">Theme</span>
+            </button>
+
+            <ul class="dropdown-menu w-100" aria-labelledby="bd-theme">
+              <li>
+                <button type="button" class="dropdown-item d-flex justify-content-between align-items-center" data-bs-theme-value="light">
+                  Light
+                  <span class="checkmark">✓</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="dropdown-item d-flex justify-content-between align-items-center" data-bs-theme-value="dark">
+                  Dark
+                  <span class="checkmark">✓</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="dropdown-item d-flex justify-content-between align-items-center" data-bs-theme-value="auto">
+                  Auto
+                  <span class="checkmark">✓</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+
+        </div>
+      </aside>
+
+      <!-- Main content -->
+      <main class="col-md-9 main-content p-4">
+        <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+          <h1 class="m-0">Animals</h1>
+          <input type="text" id="searchInput" class="form-control w-auto" style="min-width: 260px;" placeholder="Search Animals" />
+        </div>
+
+        <div id="animalContainer" class="row mt-4 g-4">
+          <!-- Use your own images; examples below -->
+          <div class="col-md-4 text-center animal" data-category="birds">
+            <img src="images/penguins.jpg" alt="Penguin" class="animal-img" />
+            <p class="mt-2">Penguin</p>
+          </div>
+
+          <div class="col-md-4 text-center animal" data-category="mammals">
+            <img src="images/puppies.webp" alt="Dog" class="animal-img" />
+            <p class="mt-2">Dog</p>
+          </div>
+
+          <div class="col-md-4 text-center animal" data-category="wild">
+            <img src="images/Cat.jpg" alt="Cat" class="animal-img" />
+            <p class="mt-2">Cat</p>
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <!-- Your ZIP file script (theme toggler) -->
+  <script src="darkmodetoggle.js"></script>
+
+  <!-- Your page logic -->
+  <script src="script.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
